@@ -66,7 +66,6 @@ src.taskmanager
 
 *  Add task priorities
 *  Add due dates
-*  Create a GUI (JavaFX or Swing)
 *  Convert to REST API (Spring Boot)
 *  Replace file storage with a database
 
@@ -86,4 +85,4 @@ This project is part of my learning journey in **Java Backend Development**, foc
 
 ##  Show your support
 
-If you like this project, give it a ⭐️ on GitHub!
+If you like this project, give it a ⭐️ on Repo!
